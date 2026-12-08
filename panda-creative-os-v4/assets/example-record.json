@@ -1,0 +1,25 @@
+{
+  "id": "EXAMPLE-001",
+  "route": "panda-ad",
+  "mechanism": "视觉隐喻",
+  "concept": "把反复解释变成一摞重复便签",
+  "status": "draft",
+  "gates": {
+    "S0": "UNVERIFIED",
+    "L0": "UNVERIFIED",
+    "C0": "UNVERIFIED"
+  },
+  "execution": {
+    "candidate_count": 1,
+    "research_sources": [],
+    "program": "not_run",
+    "audio": "not_run"
+  },
+  "metrics": {
+    "views": null,
+    "three_second_retention": null,
+    "completion_rate": null,
+    "qualified_leads": null
+  },
+  "hypothesis": "画面能否使老板迅速理解上下文能力；未验证"
+}

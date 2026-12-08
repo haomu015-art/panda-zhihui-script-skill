@@ -1,3 +1,17 @@
+# 熊猫智汇 Creative OS V4.0
+
+新版创意生产总控及四套引擎已作为独立目录加入仓库，原 V2.1 保留。
+
+- [V4.0 使用说明](panda-creative-os-v4/README.md)
+- [总控 Skill](panda-creative-os-v4/panda-creative-os/SKILL.md)
+- [创意广告 Skill](panda-creative-os-v4/panda-ad/SKILL.md)
+- [原创剧情 Skill](panda-creative-os-v4/panda-story/SKILL.md)
+- [爆款复刻 Skill](panda-creative-os-v4/panda-remix/SKILL.md)
+- [热点借势 Skill](panda-creative-os-v4/panda-trend/SKILL.md)
+- [测试记录](panda-creative-os-v4/TEST-RESULTS.md)
+
+---
+
 # 🐼 熊猫智汇短视频爆款换皮 Skill (`panda-zhihui-script-skill` v2.1)
 
 本 Skill 专为解决大模型写营销喜剧脚本“**一放开就魔改结构、一自己写就尬**”的问题，采用 **「70%~80% 参考原句锁死 + 仅替换 20%~30% 核心槽位 + Python 双检门禁」** 的工业化换皮架构。
